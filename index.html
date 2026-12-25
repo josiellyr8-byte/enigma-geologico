@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GEO-SCAN v1.98 // Análise de Amostra Confidencial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="crt-overlay"></div>
+
+  <main class="terminal">
+    <header class="terminal-header">
+      <div class="status-bar">
+        <span>SISTEMA: ERIKLES-SCAN v1.0</span>
+        <span id="nivel-indicador">CAMADA: 1 / 5</span>
+      </div>
+      <h1>⛏️ PROJETO: ROCHA MISTERIOSA</h1>
+      <p class="subtitulo">Acesso restrito ao geólogo mais inteligente. Escave as 5 camadas para revelar o fóssil digital.</p>
+    </header>
+
+    <!-- ETAPA 1: CHARADA DA AMIZADE -->
+    <section id="etapa-1" class="etapa ativa">
+      <h2>[CAMADA 1] ESTRATO DA MEMÓRIA</h2>
+      <p class="pista">
+        "Para calibrar o sismógrafo, responda: <strong>Qual foi a primeira música que você me enviou?</strong>"
+      </p>
+      <div class="input-group">
+        <input type="text" id="resp-1" placeholder="Digite a resposta..." autocomplete="off">
+        <button type="button" onclick="verificarEtapa1()">ESCAVAR</button>
+        <button type="button" class="btn-dica" onclick="mostrarDica(1)">DICA</button>
+      </div>
+      <p id="erro-1" class="msg-erro"></p>
+      <p id="dica-1" class="msg-dica"></p>
+    </section>
+
+    <!-- ETAPA 2: DATA IMPORTANTE -->
+    <section id="etapa-2" class="etapa">
+      <h2>[CAMADA 2] DATAÇÃO RADIOMÉTRICA</h2>
+      <p class="pista">
+        "Amostra registrada no evento histórico: <strong>Em qual mês começamos a conversar?</strong><br>
+        Insira o código no formato <code>MMAAAA</code>."
+      </p>
+      <div class="input-group">
+        <input type="text" id="resp-2" placeholder="Ex: 032027" autocomplete="off">
+        <button type="button" onclick="verificarEtapa2()">DATAR AMOSTRA</button>
+        <button type="button" class="btn-dica" onclick="mostrarDica(2)">DICA</button>
+      </div>
+      <p id="erro-2" class="msg-erro"></p>
+      <p id="dica-2" class="msg-dica"></p>
+    </section>
+
+    <!-- ETAPA 3: SENHA ESCONDIDA NA PÁGINA -->
+    <section id="etapa-3" class="etapa">
+      <h2>[CAMADA 3] ESPECTROSCOPIA OCULTA</h2>
+      <p class="pista">
+        "Alguns minerais só aparecem sob luz ultravioleta... ou quando um geólogo curioso <strong>seleciona o vazio abaixo</strong> (ou inspeciona as entranhas desta rocha)."
+      </p>
+      <p class="texto-oculto">CÓDIGO SECRETO DA CAMADA 3: OBSIDIANA99</p>
+      <div class="input-group">
+        <input type="text" id="resp-3" placeholder="Insira o código encontrado..." autocomplete="off">
+        <button type="button" onclick="verificarEtapa3()">ANALISAR</button>
+        <button type="button" class="btn-dica" onclick="mostrarDica(3)">DICA</button>
+      </div>
+      <p id="erro-3" class="msg-erro"></p>
+      <p id="dica-3" class="msg-dica"></p>
+    </section>
+
+    <!-- ETAPA 4: MINIGAME DE ESCAVAÇÃO -->
+    <section id="etapa-4" class="etapa">
+      <h2>[CAMADA 4] ESCAVAÇÃO DE CAMPO</h2>
+      <p class="pista">
+        "O radar detectou um <strong>Cristal Raro (💎)</strong> escondido sob uma destas 9 rochas. Use sua picareta clicando nas pedras para escavar!"
+      </p>
+      <div id="grid-rochas" class="grid-rochas"></div>
+      <p id="status-minigame" class="msg-info">Aguardando primeira picaretada...</p>
+    </section>
+
+    <!-- ETAPA 5: ENIGMA FINAL -->
+    <section id="etapa-5" class="etapa">
+      <h2>[CAMADA 5] O NÚCLEO DA TERRA</h2>
+      <p class="pista">
+        "Última barreira! Eu tenho dureza 10 na escala de Mohs, sou feito de carbono puro e sou o melhor amigo dos geólogos. O que eu sou?"
+      </p>
+      <div class="input-group">
+        <input type="text" id="resp-5" placeholder="Digite o mineral..." autocomplete="off">
+        <button type="button" onclick="verificarEtapa5()">LIBERAR NÚCLEO</button>
+        <button type="button" class="btn-dica" onclick="mostrarDica(5)">DICA</button>
+      </div>
+      <p id="erro-5" class="msg-erro"></p>
+      <p id="dica-5" class="msg-dica"></p>
+    </section>
+
+    
+    <!-- TELA FINAL: VÍDEO DO PAPAI NOEL -->
+<section id="tela-final" class="etapa">
+  <h2 class="titulo-vitoria">🚨 ALERTA: FÓSSIL LENDÁRIO ENCONTRADO! 🚨</h2>
+  <p class="pista">
+    Parabéns, Érikles! Depois de cavar cinco camadas, quebrar pedra no minigame e vasculhar o código-fonte, você achou o resultado: 
+  <div class="video-container">
+    <video id="video-surpresa" controls playsinline>
+      <source src="papai-noel.mp4" type="video/mp4">
+      Seu navegador não suporta a reprodução do vídeo.
+    </video>
+  </div>
+  <div class="acoes-final">
+    <button type="button" class="btn-reiniciar" onclick="reiniciarEnigma()">REINICIAR ESCAVAÇÃO</button>
+  </div>
+</section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
